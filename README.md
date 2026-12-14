@@ -1,65 +1,54 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm ACX</h1>
-
-
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
-
-## 📌 About Me
-- 💡 <em>✏️ A sentence about you and what you do.</em>
-
-
-## 📊 GitHub Stats & Trophies
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=afterclassexe&theme=github-dark&mode=dark" alt="afterclassexe's GitHub Stats" width="49%" />
-  <img src="https://streak-stats.demolab.com/?user=afterclassexe&theme=nightowl&hide_border=true&cache_seconds=86400" alt="afterclassexe's GitHub Streak" width="49%" />
-</p>
+## Delivery pipeline
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=afterclassexe&theme=github-dark&mode=dark" alt="Top Languages" />
+  <img src="https://www.gitskins.com/api/section/hero?username=afterclassexe&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F365411265%3Fu%3D6538f5ad951e7fa27c698fa37f40254eba1406c8%26v%3D4" alt="afterclassexe hero visual" />
 </p>
+
+**ACX** · Frontend or full-stack engineer
+
+## Operating principles
+
+<pre><code>ROLE        = Frontend or full-stack engineer
+LOCATION    = remote
+PUBLIC_REPOS = 3
+COMMUNITY   = 0 followers</code></pre>
+
+Code. Learn. Build. Repeat.
+
+## Uptime in motion
+
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=afterclassexe&theme=github-dark&mode=dark" alt="ACX's GitHub Trophies" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=afterclassexe&theme=github-dark" alt="afterclassexe contribution activity" />
 </p>
+
+## Service signals
+
 <p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=afterclassexe&theme=github-dark&mode=dark" alt="afterclassexe's Activity Graph" />
+  <img src="https://www.gitskins.com/api/section/stats?username=afterclassexe&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F365411265%3Fu%3D6538f5ad951e7fa27c698fa37f40254eba1406c8%26v%3D4" alt="afterclassexe stats visual" />
 </p>
 
+<p><code>8 contributions</code> · <code>0 day streak</code></p>
 
+## Infrastructure shipped
 
+- **[ACX.OS](https://github.com/afterclassexe/ACX.OS)** — An interactive personal developer portfolio presented as a custom desktop operating system. Built After Class. · ⭐ 0
+- **[Personal-Projects](https://github.com/afterclassexe/Personal-Projects)** — Just some project I've been building, experimenting with, and improving one step at a time. · ⭐ 0
+- **[afterclassexe](https://github.com/afterclassexe/afterclassexe)** — My digital identity on GitHub — showcasing my skills, projects, passion for technology, and continuous journey as a developer. · ⭐ 0
 
-## 🛠️ Languages & Tools
+## Platform toolkit
 
-> ## Programming Languages
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="48" height="48" style="margin: 4px;" /></p>
+<p><code>afterclassexe@github:~$ toolbox --list</code></p>
 
-> ## Frontend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=afterclassexe&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F365411265%3Fu%3D6538f5ad951e7fa27c698fa37f40254eba1406c8%26v%3D4" alt="afterclassexe stack visual" />
+</p>
 
-> ## Backend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
+## Keep it moving
 
-> ## Database
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=afterclassexe&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F365411265%3Fu%3D6538f5ad951e7fa27c698fa37f40254eba1406c8%26v%3D4" alt="afterclassexe social visual" />
+</p>
 
-> ## DevOps & Cloud
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
+<a href="https://github.com/afterclassexe">GitHub</a>
 
-> ## Tools
-<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" /></p>
-
-
-## 🔗 Connect with Me
-<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:you@example.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=afterclassexe&theme=github-dark&mode=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=afterclassexe&theme=github-dark&mode=dark" />
-  <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=afterclassexe&theme=github-dark&mode=dark" />
-</picture>
-
-
-
-<div align="center">
-  <!---->
-</div>
-
-<p align="center"><sub>ACX · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
+<p align="center"><sub>ACX · DevOps profile generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
