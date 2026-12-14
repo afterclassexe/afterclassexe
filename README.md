@@ -1,54 +1,29 @@
-## Delivery pipeline
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/hero?username=afterclassexe&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F365411265%3Fu%3D6538f5ad951e7fa27c698fa37f40254eba1406c8%26v%3D4" alt="afterclassexe hero visual" />
+<p>
+  <a href="https://github.com/afterclassexe">
+    <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-hero?username=afterclassexe&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F365411265%3Fu%3D6538f5ad951e7fa27c698fa37f40254eba1406c8%26v%3D4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-hero?username=afterclassexe&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F365411265%3Fu%3D6538f5ad951e7fa27c698fa37f40254eba1406c8%26v%3D4&amp;mode=light" alt="afterclassexe — Architectural Blueprint CAD" width="100%"></picture>
+  </a>
 </p>
 
-**ACX** · Frontend or full-stack engineer
-
-## Operating principles
-
-<pre><code>ROLE        = Frontend or full-stack engineer
-LOCATION    = remote
-PUBLIC_REPOS = 3
-COMMUNITY   = 0 followers</code></pre>
-
-Code. Learn. Build. Repeat.
-
-## Uptime in motion
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=afterclassexe&theme=github-dark" alt="afterclassexe contribution activity" />
+<p>
+  <a href="https://github.com/afterclassexe"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=afterclassexe&amp;skin=blueprint-cad&amp;k=github&amp;i=0&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=afterclassexe&amp;skin=blueprint-cad&amp;k=github&amp;i=0&amp;mode=light" alt="@afterclassexe" height="32"></picture></a>
+  <a href="https://github.com/afterclassexe/ACX.OS"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=afterclassexe&amp;skin=blueprint-cad&amp;k=flagship&amp;i=1&amp;r=ACX.OS&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=afterclassexe&amp;skin=blueprint-cad&amp;k=flagship&amp;i=1&amp;r=ACX.OS&amp;mode=light" alt="ACX.OS" height="32"></picture></a>
+  <a href="https://github.com/afterclassexe?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=afterclassexe&amp;skin=blueprint-cad&amp;k=repos&amp;i=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=afterclassexe&amp;skin=blueprint-cad&amp;k=repos&amp;i=2&amp;mode=light" alt="Repositories" height="32"></picture></a>
 </p>
 
-## Service signals
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=afterclassexe&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F365411265%3Fu%3D6538f5ad951e7fa27c698fa37f40254eba1406c8%26v%3D4" alt="afterclassexe stats visual" />
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=afterclassexe&amp;skin=blueprint-cad&amp;n=1&amp;c=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=afterclassexe&amp;skin=blueprint-cad&amp;n=1&amp;c=2&amp;mode=light" alt="Selected Repositories" width="100%"></picture>
 </p>
 
-<p><code>8 contributions</code> · <code>0 day streak</code></p>
-
-## Infrastructure shipped
-
-- **[ACX.OS](https://github.com/afterclassexe/ACX.OS)** — An interactive personal developer portfolio presented as a custom desktop operating system. Built After Class. · ⭐ 0
-- **[Personal-Projects](https://github.com/afterclassexe/Personal-Projects)** — Just some project I've been building, experimenting with, and improving one step at a time. · ⭐ 0
-- **[afterclassexe](https://github.com/afterclassexe/afterclassexe)** — My digital identity on GitHub — showcasing my skills, projects, passion for technology, and continuous journey as a developer. · ⭐ 0
-
-## Platform toolkit
-
-<p><code>afterclassexe@github:~$ toolbox --list</code></p>
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=afterclassexe&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F365411265%3Fu%3D6538f5ad951e7fa27c698fa37f40254eba1406c8%26v%3D4" alt="afterclassexe stack visual" />
+<p>
+  <a href="https://github.com/afterclassexe/ACX.OS"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=afterclassexe&amp;skin=blueprint-cad&amp;i=0&amp;r=ACX.OS&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=afterclassexe&amp;skin=blueprint-cad&amp;i=0&amp;r=ACX.OS&amp;mode=light" alt="ACX.OS" width="49%"></picture></a>&nbsp;<a href="https://github.com/afterclassexe/Personal-Projects"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=afterclassexe&amp;skin=blueprint-cad&amp;i=1&amp;r=Personal-Projects&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=afterclassexe&amp;skin=blueprint-cad&amp;i=1&amp;r=Personal-Projects&amp;mode=light" alt="Personal-Projects" width="49%"></picture></a>
 </p>
 
-## Keep it moving
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=afterclassexe&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F365411265%3Fu%3D6538f5ad951e7fa27c698fa37f40254eba1406c8%26v%3D4" alt="afterclassexe social visual" />
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=afterclassexe&amp;skin=blueprint-cad&amp;n=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=afterclassexe&amp;skin=blueprint-cad&amp;n=2&amp;mode=light" alt="Contribution Activity" width="100%"></picture>
 </p>
 
-<a href="https://github.com/afterclassexe">GitHub</a>
+<p>
+  <a href="https://github.com/afterclassexe"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-activity?username=afterclassexe&amp;skin=blueprint-cad&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-activity?username=afterclassexe&amp;skin=blueprint-cad&amp;mode=light" alt="afterclassexe's contribution space shooter" width="100%"></picture></a>
+</p>
 
-<p align="center"><sub>ACX · DevOps profile generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
+<sub>Architectural Blueprint CAD skin · made with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
